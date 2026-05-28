@@ -1,0 +1,220 @@
+{
+  "ranked_ingredient_ids": [
+    "electrolyte_blend",
+    "magnesium_citrate",
+    "magnesium_glycinate",
+    "potassium_citrate",
+    "sodium_chloride",
+    "l_theanine",
+    "taurine",
+    "caffeine",
+    "green_tea_extract",
+    "matcha",
+    "citric_acid",
+    "creatine"
+  ],
+  "ranked_ingredients": [
+    {
+      "composite_score": 81.3,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 78.0,
+        "fasting_fit": 82.0,
+        "fasting_relevance": 78.0,
+        "formulation": 88.0,
+        "safety": 90.0
+      },
+      "ingredient_id": "electrolyte_blend",
+      "rank": 1,
+      "recommendation": "include",
+      "total_score": 81.3
+    },
+    {
+      "composite_score": 81.3,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 78.0,
+        "fasting_fit": 82.0,
+        "fasting_relevance": 78.0,
+        "formulation": 88.0,
+        "safety": 90.0
+      },
+      "ingredient_id": "magnesium_citrate",
+      "rank": 2,
+      "recommendation": "include",
+      "total_score": 81.3
+    },
+    {
+      "composite_score": 81.3,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 78.0,
+        "fasting_fit": 82.0,
+        "fasting_relevance": 78.0,
+        "formulation": 88.0,
+        "safety": 90.0
+      },
+      "ingredient_id": "magnesium_glycinate",
+      "rank": 3,
+      "recommendation": "include",
+      "total_score": 81.3
+    },
+    {
+      "composite_score": 81.3,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 78.0,
+        "fasting_fit": 82.0,
+        "fasting_relevance": 78.0,
+        "formulation": 88.0,
+        "safety": 90.0
+      },
+      "ingredient_id": "potassium_citrate",
+      "rank": 4,
+      "recommendation": "include",
+      "total_score": 81.3
+    },
+    {
+      "composite_score": 81.3,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 78.0,
+        "fasting_fit": 82.0,
+        "fasting_relevance": 78.0,
+        "formulation": 88.0,
+        "safety": 90.0
+      },
+      "ingredient_id": "sodium_chloride",
+      "rank": 5,
+      "recommendation": "include",
+      "total_score": 81.3
+    },
+    {
+      "composite_score": 76.3,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 58.0,
+        "fasting_fit": 82.0,
+        "fasting_relevance": 78.0,
+        "formulation": 88.0,
+        "safety": 90.0
+      },
+      "ingredient_id": "l_theanine",
+      "rank": 6,
+      "recommendation": "include",
+      "total_score": 76.3
+    },
+    {
+      "composite_score": 76.3,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 58.0,
+        "fasting_fit": 82.0,
+        "fasting_relevance": 78.0,
+        "formulation": 88.0,
+        "safety": 90.0
+      },
+      "ingredient_id": "taurine",
+      "rank": 7,
+      "recommendation": "include",
+      "total_score": 76.3
+    },
+    {
+      "composite_score": 73.95,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 78.0,
+        "fasting_fit": 68.0,
+        "fasting_relevance": 78.0,
+        "formulation": 88.0,
+        "safety": 55.0
+      },
+      "ingredient_id": "caffeine",
+      "rank": 8,
+      "recommendation": "include_conditional",
+      "total_score": 73.95
+    },
+    {
+      "composite_score": 73.95,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 78.0,
+        "fasting_fit": 68.0,
+        "fasting_relevance": 78.0,
+        "formulation": 88.0,
+        "safety": 55.0
+      },
+      "ingredient_id": "green_tea_extract",
+      "rank": 9,
+      "recommendation": "include_conditional",
+      "total_score": 73.95
+    },
+    {
+      "composite_score": 73.95,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 78.0,
+        "fasting_fit": 68.0,
+        "fasting_relevance": 78.0,
+        "formulation": 88.0,
+        "safety": 55.0
+      },
+      "ingredient_id": "matcha",
+      "rank": 10,
+      "recommendation": "include_conditional",
+      "total_score": 73.95
+    },
+    {
+      "composite_score": 70.7,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 58.0,
+        "fasting_fit": 62.0,
+        "fasting_relevance": 65.0,
+        "formulation": 88.0,
+        "safety": 90.0
+      },
+      "ingredient_id": "citric_acid",
+      "rank": 11,
+      "recommendation": "include",
+      "total_score": 70.7
+    },
+    {
+      "composite_score": 70.7,
+      "dimension_scores": {
+        "compliance": 85.0,
+        "consumer_demand": 62.0,
+        "evidence": 58.0,
+        "fasting_fit": 62.0,
+        "fasting_relevance": 65.0,
+        "formulation": 88.0,
+        "safety": 90.0
+      },
+      "ingredient_id": "creatine",
+      "rank": 12,
+      "recommendation": "include",
+      "total_score": 70.7
+    }
+  ],
+  "scoring_rubric_version": "canonical_v1",
+  "weights_used": {
+    "compliance": 0.1,
+    "consumer_demand": 0.05,
+    "evidence": 0.25,
+    "fasting_fit": 0.15,
+    "fasting_relevance": 0.2,
+    "formulation": 0.1,
+    "safety": 0.15
+  }
+}

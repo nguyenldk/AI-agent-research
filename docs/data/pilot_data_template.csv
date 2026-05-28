@@ -1,0 +1,3 @@
+participant_id,formula_version,date,time_since_last_meal,hunger_score,energy_score,mental_clarity_score,cravings_score,taste_score,aftertaste_score,gi_symptoms,fasting_completed,repeat_use_intent,notes
+P001,V1,2026-01-01,14,5,7,7,4,8,6,none,yes,8,"Felt good but slightly salty"
+P002,V1,2026-01-01,16,4,8,8,3,7,5,bloating,yes,6,"Taste acceptable but stomach felt heavy"

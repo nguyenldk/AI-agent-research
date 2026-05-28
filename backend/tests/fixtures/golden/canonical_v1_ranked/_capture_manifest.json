@@ -1,0 +1,9 @@
+{
+  "agent_mode": "mock",
+  "capture_script": "scripts/capture_canonical_v1_golden.py",
+  "phase1_ranked_count": 12,
+  "phase2_ranked_count": 12,
+  "project_root": "F:\\Download\\Zenovabiotics\\AI agent research",
+  "retrieval_mode": "mock",
+  "scoring_rubric_version": "canonical_v1"
+}
